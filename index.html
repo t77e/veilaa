@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VEILA BOUTIQUE — изделия из натуральной кожи</title>
+<meta name="description" content="VEILA BOUTIQUE — премиальные изделия из натуральной кожи, питона и крокодила ручной работы: барсетки, головные уборы, обувь и аксессуары.">
+<link rel="icon" href="assets/images/logo.jpg" onerror="this.remove()">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- intro cinematic -->
+<div id="intro">
+  <div class="intro-glow"></div>
+  <div class="intro-avatar" id="intro-avatar">
+    <img src="assets/images/logo.jpg" alt="VEILA BOUTIQUE" onerror="document.getElementById('intro-avatar').classList.add('fallback'); document.getElementById('intro-avatar').textContent='V';">
+  </div>
+  <div class="intro-rule">
+    <span class="intro-line intro-line-l"></span>
+    <span class="intro-dot"></span>
+    <span class="intro-line intro-line-r"></span>
+  </div>
+  <div class="intro-word">VEILA</div>
+  <div class="intro-sub">Бутик</div>
+  <div class="intro-tagline">Натуральная кожа · Питон · Крокодил</div>
+  <button type="button" class="intro-skip" id="intro-skip">Пропустить</button>
+</div>
+
+<div id="app-header"></div>
+<div id="app-drawers"></div>
+
+<main>
+  <section class="hero">
+    <div class="hero-bg"><img src="assets/images/hero/hero-main.jpg" alt="VEILA Boutique"></div>
+    <div class="hero-scrim"></div>
+    <div class="hero-content">
+      <span class="eyebrow" style="opacity:1;">Ручная работа · Натуральная кожа</span>
+      <h1 data-i18n="hero_title">Совершенство<br>в каждой детали</h1>
+      <p data-i18n="hero_sub">Изделия из натуральной кожи, питона и крокодила ручной работы. Бутик премиальных аксессуаров.</p>
+      <div class="hero-actions">
+        <a href="catalog.html" class="btn btn-gold" data-i18n="hero_btn_catalog">Каталог</a>
+        <a href="contacts.html" class="btn btn-outline" data-i18n="hero_btn_contact">Связаться</a>
+      </div>
+    </div>
+    <div class="scroll-cue"><span>Вниз</span><div class="stick"></div></div>
+  </section>
+
+  <section class="section" id="categories">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="cats_title">Категории</span>
+        <h2 data-i18n="cats_title">Категории</h2>
+        <div class="divider"></div>
+        <p data-i18n="cats_sub">Каждое изделие — результат ремесленного мастерства и внимания к деталям</p>
+      </div>
+      <div class="cat-grid" id="cat-grid"></div>
+    </div>
+  </section>
+
+  <section class="section tight" id="about" style="background:var(--c-charcoal); border-top:1px solid var(--c-line-soft); border-bottom:1px solid var(--c-line-soft);">
+    <div class="container">
+      <div class="about-hero">
+        <img class="reveal" src="assets/images/about/about-1.jpg" alt="VEILA Boutique — натуральная кожа">
+        <div class="about-text reveal">
+          <span class="eyebrow" data-i18n="about_title">О бренде</span>
+          <h2 style="margin-bottom:22px; font-size:clamp(26px,3.4vw,38px);">Кожа, которая рассказывает историю</h2>
+          <p>VEILA BOUTIQUE — бутик изделий из натуральной кожи, экзотической кожи питона и крокодила. Мы создаём барсетки, головные уборы, обувь, ремни и аксессуары, в которых сочетаются традиционное ремесло и современная эстетика.</p>
+          <p>Каждое изделие проходит через руки мастеров, которые годами оттачивали технику выделки и строчки. Мы отбираем только кожу высшей категории — плотную, эластичную, способную десятилетиями сохранять форму и благородно стареть.</p>
+        </div>
+      </div>
+
+      <div class="value-grid">
+        <div class="value-item reveal">
+          <div class="vi-icon"><svg class="svg-icon" style="width:26px;height:26px"><use href="assets/icons/sprite.svg#i-leaf"></use></svg></div>
+          <h3>Натуральные материалы</h3>
+          <p>Телячья кожа растительного дубления, кожа питона и крокодила — только сертифицированное сырьё от проверенных поставщиков.</p>
+        </div>
+        <div class="value-item reveal">
+          <div class="vi-icon"><svg class="svg-icon" style="width:26px;height:26px"><use href="assets/icons/sprite.svg#i-hand"></use></svg></div>
+          <h3>Ручная работа</h3>
+          <p>Раскрой, шитьё и полировка кромки выполняются вручную — от первого до последнего стежка.</p>
+        </div>
+        <div class="value-item reveal">
+          <div class="vi-icon"><svg class="svg-icon" style="width:26px;height:26px"><use href="assets/icons/sprite.svg#i-shield"></use></svg></div>
+          <h3>Гарантия качества</h3>
+          <p>Каждое изделие проходит контроль перед отправкой. Мы уверены в долговечности того, что делаем.</p>
+        </div>
+      </div>
+
+      <div class="about-banner reveal">
+        <img src="assets/images/about/about-2.jpg" alt="VEILA Boutique — мастерство">
+        <div class="about-banner-scrim"></div>
+        <p class="about-banner-quote">«Мы не гонимся за массовостью. Каждая партия — это ограниченное количество изделий, поэтому каждый клиент VEILA получает вещь, а не серийный товар.»</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="reviews_title">Отзывы</span>
+        <h2 data-i18n="reviews_title">Отзывы</h2>
+        <div class="divider"></div>
+        <p data-i18n="reviews_sub">Что говорят наши клиенты</p>
+      </div>
+      <div class="reviews-grid" id="reviews-grid-home"></div>
+      <div style="text-align:center; margin-top:50px;">
+        <a href="reviews.html" class="btn btn-line" data-i18n="reviews_title">Отзывы</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="app-footer"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/pages.js"></script>
+<script>
+document.addEventListener('veila:ready', () => {
+  const grid = document.getElementById('reviews-grid-home');
+  if (grid) grid.innerHTML = window.VEILA_REVIEWS.slice(0,3).map(r => `
+    <div class="review-card reveal">
+      <div class="rc-stars">${Array.from({length:5}).map((_,i)=>veilaSvgStr(i<r.stars?'i-star':'i-star-outline')).join('')}</div>
+      <p>«${r.text}»</p>
+      <div class="rc-person"><div class="avatar-init">${r.name.charAt(0)}</div><div><div class="rc-name">${r.name}</div><div class="rc-role">${r.role}</div></div></div>
+    </div>`).join('');
+  veilaInitReveal();
+});
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>
